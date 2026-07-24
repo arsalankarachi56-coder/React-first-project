@@ -1,0 +1,22 @@
+.projects{
+    padding:100px 6%;
+    background:white;
+    text-align:center;
+}
+
+.projects h4{
+    color:#2563eb;
+    letter-spacing:2px;
+}
+
+.projects h2{
+    font-size:45px;
+    color:#0f172a;
+    margin:15px 0 60px;
+}
+
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
