@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/React-first-project/static/css/main.1789b4ec.css",
+    "main.js": "/React-first-project/static/js/main.ab6ec535.js",
+    "static/js/453.e5e03da3.chunk.js": "/React-first-project/static/js/453.e5e03da3.chunk.js",
+    "static/media/hero.jpg": "/React-first-project/static/media/hero.5328628cd44c846bdba6.jpg",
+    "static/media/about.jpg": "/React-first-project/static/media/about.892aba14963d399a7c18.jpg",
+    "static/media/card.jpg": "/React-first-project/static/media/card.c13852d3786d27d15d84.jpg",
+    "index.html": "/React-first-project/index.html",
+    "main.1789b4ec.css.map": "/React-first-project/static/css/main.1789b4ec.css.map",
+    "main.ab6ec535.js.map": "/React-first-project/static/js/main.ab6ec535.js.map",
+    "453.e5e03da3.chunk.js.map": "/React-first-project/static/js/453.e5e03da3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1789b4ec.css",
+    "static/js/main.ab6ec535.js"
+  ]
+}
