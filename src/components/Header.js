@@ -2,7 +2,7 @@ import "./Header.css";
 
 function Header() {
   return (
-    <header className="header" id="home">
+    <header className="header">
 
       <div className="logo">
         <h2>TechNova</h2>

@@ -3,7 +3,7 @@ import heroImage from "../assets/hero.jpg";
 
 function Hero() {
   return (
-    <section  className="hero" id="home">
+    <section className="hero" id="home">
 
       <div className="hero-text">
 
